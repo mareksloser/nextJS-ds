@@ -2,6 +2,12 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
+import "@gov-design-system-ce/styles/html/tokens.css";
+import "@gov-design-system-ce/styles/html/styles.css";
+import "@gov-design-system-ce/styles/html/layout.css";
+import "@gov-design-system-ce/styles/html/components.css";
+import "@gov-design-system-ce/styles/html/animations.css";
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
